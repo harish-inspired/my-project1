@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+resemblyzer
+librosa
+numpy
+scikit-learn
+python-multipart
+bcrypt
+pydub
+soundfile
